@@ -1,8 +1,14 @@
-Hi there.  
-I'm an Android Developer based in Tokyo.  
+Hi there.
 
-I develop UI libraries such as LazyTimetable, which makes it easy to create timetables for conferences and festivals using Jetpack Compose, and Cropify, a library for cropping images with Jetpack Compose.  
-Previously, I also created TimetableLayout, a RecyclerView.LayoutManager implementation of LazyTimetable.  
+I'm a software engineer based in Tokyo, Japan, with over 10 years of experience in Android development.
+
+I focus on building native Android apps, designing reusable UI components, and improving developer experience.
+
+I develop open-source libraries for Jetpack Compose, including [LazyTimetable](https://github.com/MoyuruAizawa/LazyTimetable) for displaying timetables and [Cropify](https://github.com/MoyuruAizawa/Cropify) for cropping images.
+
+I also created [TimetableLayout](https://github.com/MoyuruAizawa/TimetableLayout), the RecyclerView-based predecessor to LazyTimetable.
+
+In my spare time, I develop FiveM servers and custom scripts. I plan to release some of my scripts in the future.
 
 | [LazyTimetable](https://github.com/MoyuruAizawa/LazyTimetable) | [TimetableLayout](https://github.com/MoyuruAizawa/TimetableLayout) | [Cropify](https://github.com/MoyuruAizawa/Cropify) |
 | --- | --- | --- |
